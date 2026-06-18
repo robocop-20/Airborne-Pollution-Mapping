@@ -11,4 +11,4 @@ timestamp,latitude,longitude,altitude_m,pm1_0,pm2_5,pm4_0,pm10,temperature_c,hum
 ```
 
 ## Sample file
-Use `/home/runner/work/Airborne-Pollution-Mapping/Airborne-Pollution-Mapping/sample_data/example_flight_log.csv` as a baseline format.
+Use `sample_data/example_flight_log.csv` as a baseline format.
